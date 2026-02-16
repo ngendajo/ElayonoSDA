@@ -1,7 +1,7 @@
 <style>
         :root {
-            --primary-color: #3a7bd5;
-            --secondary-color: #00d2ff;
+            --primary-color: rgb(46, 79, 117);
+            --secondary-color: rgb(246, 246, 246);
             --text-color: #333;
             --light-bg: #f8f9fa;
             --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -194,9 +194,6 @@
                             echo '<div class="contact-info-two">';
                             echo '<i class="fas fa-phone"></i>';
                             echo '<p>' . (isset($row['phone']) ? htmlspecialchars($row['phone']) : 'No phone provided') . '</p>';
-                            echo '</div>';
-                            echo '<div class="department-description-two">';
-                            echo '<p>' . (isset($row['description']) ? htmlspecialchars($row['description']) : 'No description available') . '</p>';
                             echo '</div>';
                             echo '</div>';
                             echo '</div>';

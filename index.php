@@ -7,6 +7,8 @@
     <link rel="icon" href="images/sdalogo.png" type="image/x-icon">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
     <link href="header.css" rel="stylesheet">
     <link href="footer.css" rel="stylesheet">
     <style>
@@ -113,7 +115,7 @@
         #loginPopup button {
             width: 100%;
             padding: 5px;
-            background-color: #007BFF;
+            background-color: rgb(46, 79, 117);
             color: white;
             border: none;
             border-radius: 5px;
@@ -125,7 +127,7 @@
             }
         .login-button{
             padding: 10px;
-            background-color: #007BFF;
+            background-color: rgb(46, 79, 117);
             font-size: 14px;
             color: white;
             border: none;
@@ -133,7 +135,7 @@
             cursor: pointer; 
         }
         #loginPopup button:hover {
-            background-color: #0056b3;
+            background-color: rgb(46, 79, 117);
         }
         
         /* Container for sections */
@@ -237,6 +239,12 @@
             color: var(--color-accent);
             font-size: 0.9rem;
         }
+        .card-title, .card-subtitle,.card-text{
+            font-family: Quicksand;
+        }
+        .card-subtitle{
+            font-style: italic;
+        }
         
     </style>
     <script>
@@ -293,7 +301,7 @@
         $query1 = "SELECT * FROM news 
             WHERE approved_user1_id IS NOT NULL 
             AND approved_user2_id IS NOT NULL 
-            AND start_date >= CURRENT_DATE
+            AND start_date >= CURRENT_DATE OR end_date >= CURRENT_DATE
             ORDER BY start_date ASC";
 
         $resultcom = mysqli_query($conn, $query1);
@@ -471,6 +479,9 @@
                         </div>
                     </div>
                 </section>
+                <?php
+                    include 'videos.php';
+                ?>
                 <section class="container my-5">
                     <h2 class="text-center mb-5">ABAKURU B' ITORERO</h2>
                     
@@ -743,8 +754,12 @@
                                 subtitle = 'Umukuru w\' Intara';
                             } else if (elder.leader && elder.leader.toLowerCase().includes('itorero mukuru')) {
                                 subtitle = 'Umukuru w\' Itorero Mukuru';
-                            } else {
+                            }
+                            else if (elder.leader && (elder.leader.toLowerCase().includes('umukuru') || elder.leader.toLowerCase().includes('elder'))) {
                                 subtitle = 'Umukuru w\' Itorero';
+                            }
+                             else {
+                                subtitle = elder.leader;
                             }
                             
                             card.innerHTML = `
@@ -757,10 +772,10 @@
                                         <h6 class="card-subtitle mb-2 text-muted">${subtitle}</h6>
                                         <p class="card-text"><small class="text-muted">Phone: ${elder.phone || 'N/A'}</small></p>
                                         <p class="card-text"><small class="text-muted">Email: ${elder.email || 'N/A'}</small></p>
-                                        <div class="bio-text" id="bio-${elder.id}">
+                                        <!--<div class="bio-text" id="bio-${elder.id}">
                                             <p>${elder.description || 'Nta bisobanuro byuzuye bihari.'}</p>
                                         </div>
-                                        <button class="btn btn-link p-0 mt-2" onclick="toggleBio('bio-${elder.id}', this)">Soma Byinshi</button>
+                                        <button class="btn btn-link p-0 mt-2" onclick="toggleBio('bio-${elder.id}', this)">Soma Byinshi</button> -->
                                     </div>
                                 </div>
                             `;
@@ -832,8 +847,12 @@
                                 subtitle = 'Umukuru w\' Intara';
                             } else if (elder.leader && elder.leader.toLowerCase().includes('itorero mukuru')) {
                                 subtitle = 'Umukuru w\' Itorero Mukuru';
-                            } else {
+                            }
+                            else if(elder.leader && (elder.leader.toLowerCase().includes('umukuru') || elder.leader.toLowerCase().includes('elder'))){
                                 subtitle = 'Umukuru w\' Itorero';
+                            }
+                            else {
+                                subtitle = elder.leader;
                             }
                             
                             card.innerHTML = `
@@ -846,10 +865,10 @@
                                         <h6 class="card-subtitle mb-2 text-muted">${subtitle}</h6>
                                         <p class="card-text"><small class="text-muted">Phone: ${elder.phone || 'N/A'}</small></p>
                                         <p class="card-text"><small class="text-muted">Email: ${elder.email || 'N/A'}</small></p>
-                                        <div class="bio-text" id="bio-${elder.id}">
+                                       <!-- <div class="bio-text" id="bio-${elder.id}">
                                             <p>${elder.description || 'Nta bisobanuro byuzuye bihari.'}</p>
                                         </div>
-                                        <button class="btn btn-link p-0 mt-2" onclick="toggleBio('bio-${elder.id}', this)">Soma Byinshi</button>
+                                        <button class="btn btn-link p-0 mt-2" onclick="toggleBio('bio-${elder.id}', this)">Soma Byinshi</button> -->
                                     </div>
                                 </div>
                             `;
@@ -911,7 +930,7 @@
         });
 
         // Bio toggle function
-        function toggleBio(bioId, button) {
+        /* function toggleBio(bioId, button) {
             const bioElement = document.getElementById(bioId);
             if (bioElement.style.maxHeight) {
                 bioElement.style.maxHeight = null;
@@ -920,7 +939,7 @@
                 bioElement.style.maxHeight = bioElement.scrollHeight + 'px';
                 button.textContent = 'Gufunga';
             }
-        }
+        } */
         
     </script>
 </body>

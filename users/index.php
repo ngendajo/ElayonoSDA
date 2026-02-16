@@ -17,22 +17,22 @@ if (!isset($_SESSION['user_id'])) {
 </head>
 <body>
 <div class="sidebar">
-    <h2>Menu</h2>
-    <a href="index.php?page=dashboard">Dashboard</a>
-    <a href="index.php?page=users">Users</a>
-    <a href="index.php?page=elders">Upload Users</a>
-    <a href="index.php?page=sliders">Sliders</a>
-    <a href="index.php?page=messages">Messages</a>
-    <a href="index.php?page=departments">Departments</a>
-    <a href="index.php?page=news">News</a>
-    <a href="index.php?page=books">Books</a>
-    <a href="index.php?page=letters">Letters</a>
-    <a href="index.php?page=ssl">SS Lessons</a>
-    <a href="logout.php">Logout</a>
-  </div>
+  <h2>Ibikubiyemo</h2>
+  <a href="index.php?page=dashboard">Urupapuro Nyamukuru</a>
+  <a href="index.php?page=users">Abizera</a>
+  <a href="index.php?page=elders">Kwandika abizera benshi</a>
+  <a href="index.php?page=sliders">Amashusho Anyerera</a>
+  <a href="index.php?page=messages">Ubutumwa</a>
+  <a href="index.php?page=departments">Ibyiciro</a>
+  <a href="index.php?page=news">Amatangazo</a>
+  <a href="index.php?page=books">Ibitabo</a>
+  <a href="index.php?page=letters">Amabaruwa</a>
+  <a href="index.php?page=ssl">Amasomo ya SS</a>
+  <a href="logout.php">Sohoka</a>
+</div>
 
   <div class="main">
-    <h1 style="text-align: center;">Welcome, <?php echo $_SESSION['names']; ?> (<?php echo $_SESSION['user_type']; ?>)</h1>
+    <h1 style="text-align: center;">Urakaza neza, <?php echo $_SESSION['names']; ?> (<?php echo $_SESSION['user_type']; ?>)</h1>
     <div class="content">
       <?php
         $page = isset($_GET['page']) ? $_GET['page'] : 'dashboard';

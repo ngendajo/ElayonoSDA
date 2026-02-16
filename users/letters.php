@@ -5,9 +5,9 @@ require 'includes/db.php';
 
 // Define the letter types
 $letterTypes = [
-    'wedding_permission' => 'Wedding Permission Letter',
-    'sabbath_attendance' => 'Sabbath School Attendance Letter',
-    'sabbath_transfer' => 'Sabbath School Transfer Letter'
+    'wedding_permission' => 'Gukimbagira cyangwa gushyingira',
+    //'sabbath_attendance' => 'Kwemeza ko wadusuye',
+    'sabbath_transfer' => 'Gusaba gusengera ahandi'
 ];
 
 // Process form submission
@@ -334,7 +334,7 @@ if ($memberResult) {
 </head>
 <body>
     <div class="container">
-        <h1>Church Letters Management System</h1>
+        <h1>Amabaruwa yo guha abizera</h1>
         
         <?php
         // Display messages
@@ -351,20 +351,20 @@ if ($memberResult) {
         
         <div class="tab-container">
             <div class="tab-buttons">
-                <button class="tab-button active" onclick="openTab(event, 'create-letter')">Create New Letter</button>
-                <button class="tab-button" onclick="openTab(event, 'letter-list')">View All Letters</button>
+                <button class="tab-button active" onclick="openTab(event, 'create-letter')">Ibaruwa nshya</button>
+                <button class="tab-button" onclick="openTab(event, 'letter-list')">Amabaruwa yose</button>
             </div>
             
             <div id="create-letter" class="tab-content active">
-                <h2>Create New Church Letter</h2>
+                <h2>Tanga ibaruwa</h2>
                 
                 <form method="post" action="">
                     <input type="hidden" name="action" value="create_letter">
                     
                     <div class="form-group">
-                        <label for="letter_type">Letter Type</label>
+                        <label for="letter_type">Ubwoko bw' ibaruwa</label>
                         <select name="letter_type" id="letter_type" required onchange="toggleLetterFields()">
-                            <option value="">Select Letter Type</option>
+                            <option value="">Hitamo</option>
                             <?php foreach ($letterTypes as $value => $label): ?>
                                 <option value="<?php echo $value; ?>"><?php echo $label; ?></option>
                             <?php endforeach; ?>
@@ -372,11 +372,11 @@ if ($memberResult) {
                     </div>
                     
                     <div class="form-group">
-                        <label for="member_id">Member</label>
+                        <label for="member_id">Umwizera</label>
                         <div class="select-wrapper">
                             <input type="text" id="memberSearch" class="search-input" placeholder="Search members...">
                             <select name="member_id" id="member_id" required>
-                                <option value="">Select Member</option>
+                                <option value="">Hitamo Umwizera</option>
                                 <?php foreach ($members as $member): ?>
                                     <option value="<?php echo $member['id']; ?>">
                                         <?php echo $member['names']; ?>
@@ -388,119 +388,119 @@ if ($memberResult) {
                     
                     <div class="field-container">
                         <div class="form-group">
-                            <label for="from_church">From Church</label>
+                            <label for="from_church">Itorero Abarizwamo</label>
                             <input type="text" name="from_church" id="from_church" value="Elayono" required>
                         </div>
                         
                         <div class="form-group">
-                            <label for="from_region">From District</label>
+                            <label for="from_region">Intara</label>
                             <input type="text" name="from_region" id="from_region" value="Mujyejuru" required>
                         </div>
                         
                         <div class="form-group">
-                            <label for="from_field">From Field</label>
+                            <label for="from_field">Field</label>
                             <input type="text" name="from_field" id="from_field" value="CRF" required>
                         </div>
                     </div>
                     
                     <div class="field-container">
                         <div class="form-group">
-                            <label for="to_church">To Church</label>
+                            <label for="to_church">Aho agiye</label>
                             <input type="text" name="to_church" id="to_church">
                         </div>
                         
                         <div class="form-group">
-                            <label for="to_region">To District</label>
+                            <label for="to_region">Intara</label>
                             <input type="text" name="to_region" id="to_region">
                         </div>
                         
                         <div class="form-group">
-                            <label for="to_field">To Field</label>
+                            <label for="to_field">Field</label>
                             <input type="text" name="to_field" id="to_field">
                         </div>
                     </div>
                     
                     <div class="field-container sabbath-fields conditional-field">
                         <div class="form-group">
-                            <label for="start_date">Start Date</label>
+                            <label for="start_date">Itariki agiyeho</label>
                             <input type="date" name="start_date" id="start_date">
                         </div>
                         
                         <div class="form-group">
-                            <label for="end_date">End Date</label>
+                            <label for="end_date">Itariki azagarukiraho</label>
                             <input type="date" name="end_date" id="end_date">
                         </div>
                     </div>
                     
                     <div class="form-group sabbath-fields conditional-field">
-                        <label for="additional_info">Additional Information/Reason</label>
+                        <label for="additional_info">Indi mpamvu</label>
                         <textarea name="additional_info" id="additional_info" rows="3"></textarea>
                     </div>
                     
                     <!-- Wedding Permission Letter Fields -->
                     <div class="wedding-fields conditional-field">
                         <div class="form-group">
-                            <label for="role">Role in Wedding</label>
+                            <label for="role">Icyo agiye gukora mu bukwe</label>
                             <input type="text" name="role" id="role">
                         </div>
                         
                         <div class="field-container">
                             <div class="form-group">
-                                <label for="groom_name">Groom's Name</label>
+                                <label for="groom_name">Amazina y' umukwe</label>
                                 <input type="text" name="groom_name" id="groom_name">
                             </div>
                             
                             <div class="form-group">
-                                <label for="groom_church">Groom's Church</label>
+                                <label for="groom_church">Itorero</label>
                                 <input type="text" name="groom_church" id="groom_church">
                             </div>
                         </div>
                         
                         <div class="field-container">
                             <div class="form-group">
-                                <label for="bride_name">Bride's Name</label>
+                                <label for="bride_name">Amazina y' umugeni</label>
                                 <input type="text" name="bride_name" id="bride_name">
                             </div>
                             
                             <div class="form-group">
-                                <label for="bride_church">Bride's Church</label>
+                                <label for="bride_church">Itorero</label>
                                 <input type="text" name="bride_church" id="bride_church">
                             </div>
                         </div>
                         
                         <div class="field-container">
                             <div class="form-group">
-                                <label for="wedding_date">Wedding Date</label>
+                                <label for="wedding_date">Itariki y' ubukwe</label>
                                 <input type="date" name="wedding_date" id="wedding_date">
                             </div>
                             
                             <div class="form-group">
-                                <label for="wedding_location">Wedding Location</label>
+                                <label for="wedding_location">Aho buzabera</label>
                                 <input type="text" name="wedding_location" id="wedding_location">
                             </div>
                         </div>
                     </div>
                     
                     <div class="form-group">
-                        <button type="submit" class="btn">Create Letter</button>
+                        <button type="submit" class="btn">Tanga ibaruwa</button>
                     </div>
                 </form>
             </div>
             
             <div id="letter-list" class="tab-content">
-                <h2>All Letters</h2>
+                <h2>Amabaruwa yose</h2>
                 
                 <?php if (empty($letters)): ?>
-                    <p>No letters found.</p>
+                    <p>Ntamabaruwa ahari.</p>
                 <?php else: ?>
                     <table>
                         <thead>
                             <tr>
                                 <th>Reference</th>
-                                <th>Type</th>
-                                <th>Member</th>
-                                <th>Date Created</th>
-                                <th>Actions</th>
+                                <th>Ubwoko</th>
+                                <th>Umwizera</th>
+                                <th>Igihe yatangiwe</th>
+                                <th>Ibyakozwe</th>
                             </tr>
                         </thead>
                         <tbody>

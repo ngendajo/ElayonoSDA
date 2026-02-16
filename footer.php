@@ -33,28 +33,32 @@ $conn->close();
             <div class="col-lg-3 col-md-5 mb-4">
                 <div class="footer-contact">
                     <img src="images/sdalogo.png" alt="Elayon Church Logo" class="footer-logo mb-3" style="max-height: 70px;">
-                    <h5 class="text-primary mb-3">AMAKURU Y' ITUMANAHO:</h5>
+                    <h5 class="text-primary mb-3"style="color: rgb(46, 79, 117);">AMAKURU Y' ITUMANAHO:</h5>
                     <div class="contact-info">
                         <p><i class="fas fa-phone me-2"></i> +250 781 265 211</p>
                         <p><i class="fas fa-envelope me-2"></i> elayonosda@gmail.com</p>
                         <p><i class="fas fa-map-marker-alt me-2"></i> Elayon SDA Church,Mujyejuru Disctrict, CRF, Rwanda Union Mission</p>
+                        <p><i class="fas fa-university me-2"></i> Goshen Bank - 673-2019360-43 - Elayono SDA Church</p>
+                        <p><i class="fas fa-mobile-alt me-2"></i> CFMS Code: *517*2*1*078...*62489#</p>
                     </div>
                     <div class="social-icons mt-3">
-                        <a href="#" class="social-icon me-2" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-                        <a href="#" class="social-icon me-2" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                        <a href="#" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <!-- <a href="#" class="social-icon me-2" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon me-2" aria-label="Twitter"><i class="fab fa-twitter"></i></a> -->
+                        <a href="https://www.youtube.com/@ElayonoSDA" class="social-icon" aria-label="YouTube" target="_blank">
+                            <i class="fab fa-youtube"></i>
+                        </a>
                     </div>
                 </div>
             </div>
             
             <!-- Google Maps Column -->
             <div class="col-lg-5 col-md-7 mb-4">
-                <h5 class="text-primary mb-3">AHO DUKORERA</h5>
+                <h5 class="text-primary mb-3" style="color: rgb(46, 79, 117);">AHO DUKORERA</h5>
                 <div class="google-map">
                     <!-- Responsive Google Maps embed -->
                     <div class="map-responsive">
                         <iframe 
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63642.77600488557!2d29.734!3d-2.245!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19d08a4d35a344e1%3A0x4f25f1a4454523b0!2sRuhango%20District!5e0!3m2!1sen!2sus!4v1715865900000!5m2!1sen!2sus" 
+                            src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d1562.530691231134!2d29.778253250666506!3d-2.2327579994642837!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMsKwMTMnNTcuOSJTIDI5wrA0Nic0Ni4yIkU!5e1!3m2!1sen!2srw!4v1767104790960!5m2!1sen!2srw" 
                             width="100%" 
                             height="225" 
                             style="border:0; border-radius: 8px;" 
@@ -68,7 +72,7 @@ $conn->close();
             <!-- Contact Form Column -->
             <div class="col-lg-4 col-md-12">
                 <div class="footer-form">
-                    <h5 class="text-primary mb-3">TWANDIKIRE</h5>
+                    <h5 class="text-primary mb-3" style="color: rgb(46, 79, 117);">TWANDIKIRE</h5>
                     <p class="mb-3">Niba ushaka ko tugusubiza ushyire telephone cyangwa email mu butumwa</p>
                     
                         
@@ -76,7 +80,7 @@ $conn->close();
                         <div class="mb-3">
                             <textarea class="form-control" id="message" name="message" rows="3" placeholder="Andika ubutumwa bwawe hano..." required></textarea>
                         </div>
-                        <button type="submit" class="btn btn-primary">Ohereza Ubutumwa</button>
+                        <button type="submit"style="bavkground-color: rgb(46, 79, 117);" class="btn btn-primary">Ohereza Ubutumwa</button>
                     </form>
                 </div>
             </div>
@@ -112,14 +116,14 @@ $conn->close();
     width: 36px;
     height: 36px;
     border-radius: 50%;
-    background-color: #007bff;
+    background-color: rgb(46, 79, 117);
     color: white;
     text-decoration: none;
     transition: all 0.3s ease;
 }
 
 .social-icons a:hover {
-    background-color: #0056b3;
+    background-color:rgb(46, 79, 117);
     transform: translateY(-3px);
 }
 
@@ -138,7 +142,7 @@ $conn->close();
     left: 0;
     width: 100%;
     height: 100%;
-    border: 2px solid #007bff;
+    border: 2px solid rgb(46, 79, 117);
 }
 
 .contact-form textarea {

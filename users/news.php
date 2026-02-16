@@ -355,7 +355,7 @@ $conn->close();
 </head>
 <body>
     <div class="container mt-4">
-        <h1 class="mb-4">News Management</h1>
+        <h1 class="mb-4">Amatangazo</h1>
         
         <?php if (!empty($message)): ?>
             <div class="alert alert-<?php echo $message_type; ?> alert-dismissible fade show" role="alert">

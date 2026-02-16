@@ -9,6 +9,7 @@
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     <link href="header.css" rel="stylesheet">
     <link href="footer.css" rel="stylesheet">
+    <link href="amakuru.css" rel="stylesheet">
     <style>
         :root {
             --color-primary: #38306f;
@@ -120,102 +121,9 @@
             <main class="container-fluid mt-3">
                 <section class="section" id="events">
                     <h2 class="section-title text-center mb-5">Amakuru</h2>
-                    <div class="row">
-                        <!-- Past Events Column -->
-                        <div class="col-md-8">
-                            <h3 class="mb-4 text-center">Amakuru yahise</h3>
-                            <div class="row row-cols-1 row-cols-md-2 g-4">
-                                <!-- Event Card 1 -->
-                                <div class="col">
-                                    <div class="card event-card">
-                                        <img src="images/abizera1.jpg" class="card-img-top" alt="Data Analysis Workshop">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Igitaramo cya korari abahamya ba Kristo</h5>
-                                            <p class="card-text">An intensive workshop on advanced data analysis techniques for research professionals.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Event Card 2 -->
-                                <div class="col">
-                                    <div class="card event-card">
-                                        <img src="images/abizera2.jpg" class="card-img-top" alt="Research Methodology Seminar">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Igitaramo cya korari Ibyiringiro by' umugenzi</h5>
-                                            <p class="card-text">A comprehensive seminar on cutting-edge research methodologies and best practices.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Event Card 3 -->
-                                <div class="col">
-                                    <div class="card event-card">
-                                        <img src="images/inshutinziza.jpg" class="card-img-top" alt="Statistical Tools Conference">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Igitaramo cya korari Inshuti Nziza</h5>
-                                            <p class="card-text">An annual conference showcasing the latest statistical tools and their applications.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Event Card 4 -->
-                                <div class="col">
-                                    <div class="card event-card">
-                                        <img src="images/ubutabazi.jpg" class="card-img-top" alt="Data Visualization Workshop">
-                                        <div class="card-body">
-                                            <h5 class="card-title">Igitaramo cya MIFEM</h5>
-                                            <p class="card-text">A hands-on workshop focusing on effective data visualization techniques.</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <!-- Upcoming Events Column -->
-                        <div class="col-md-4">
-                            <h3 class="mb-4">Amakuru agezweho</h3>
-                            <ul id="eventList" class="upcoming-events">
-                                <li class="upcoming-event">
-                                    <div class="event-date">
-                                        <div class="event-month">Werurwe</div>
-                                        <div class="event-day">01</div>
-                                    </div>
-                                    <div class="event-info">
-                                        <div class="event-name">Igitaramo Nterankunga</div>
-                                        <div class="event-time">9:00 AM - 5:00 PM</div>
-                                    </div>
-                                </li>
-                                <li class="upcoming-event">
-                                    <div class="event-date">
-                                        <div class="event-month">Werurwe</div>
-                                        <div class="event-day">08-22</div>
-                                    </div>
-                                    <div class="event-info">
-                                        <div class="event-name">Amavuna</div>
-                                        <div class="event-time">5:00 PM - 7:00 PM</div>
-                                    </div>
-                                </li>
-                                <li class="upcoming-event">
-                                    <div class="event-date">
-                                        <div class="event-month">Werurwe</div>
-                                        <div class="event-day">29</div>
-                                    </div>
-                                    <div class="event-info">
-                                        <div class="event-name">Kwakira Abana</div>
-                                        <div class="event-time">10:00 AM - 10:30 AM</div>
-                                    </div>
-                                </li>
-                                <li class="upcoming-event">
-                                    <div class="event-date">
-                                        <div class="event-month">Mata</div>
-                                        <div class="event-day">05</div>
-                                    </div>
-                                    <div class="event-info">
-                                        <div class="event-name">Isabato yo Kwiyiriza Ubusa no Gusenga & Ifunguro Ryera</div>
-                                        <div class="event-time">08:00 AM - 4:00 PM</div>
-                                    </div>
-                                </li>
-                                
-                            </ul>
-                        </div>
-                    </div>
+                    <main id="amakuru-container">
+                        <!-- JavaScript izuzuza hano amakuru -->
+                    </main>
                 </section>
             </main>
             <?php
@@ -229,4 +137,5 @@
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
 </body>
+<script src="amakuru.js"></script>
 </html>

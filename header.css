@@ -1,3 +1,4 @@
+
 body {
     overflow-x: hidden;
     padding-top: 56px; /* Add padding to account for fixed navbar */
@@ -38,13 +39,13 @@ p,h2{
 
 .logo {
     width: 10%;
-    background-color: #2e6de7;
-    transition: all .5s ease;
-    height: 100vh; /* Full viewport height */
+    background-color: rgb(46, 79, 117); /* initial dark blue */
+    transition: background-color 0.2s ease; /* smooth transition */
+    height: 100vh;
     position: fixed;
     right: 0;
     top: 0;
-    z-index: 1020; /* Below navbar but above other content */
+    z-index: 1020;
 }
 
 .logo img {
@@ -61,12 +62,12 @@ p,h2{
 
 .navbar-nav .nav-item .nav-link:hover,
 .navbar-nav .nav-item .nav-link:focus {
-    color: #2e6de7;
+    color: rgb(46, 79, 117);
     text-decoration: underline;
 }
 
 .navbar-nav .nav-item .nav-link.active {
-    color: #2e6de7;
+    color: rgb(46, 79, 117);
     text-decoration: underline;
 }
 
@@ -103,3 +104,4 @@ p,h2{
         display: none;
     }
 }
+

@@ -55,7 +55,7 @@ function generateUniqueEmail($names, $conn) {
     }
     
     // Check if email exists in database
-    $baseEmail = $name . '@example.com';
+    $baseEmail = $name . '@gmail.com';
     $email = $baseEmail;
     $counter = 1;
     
